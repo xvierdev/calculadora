@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 20% auto;
+    width: 250px;
+    height: 300px;
+    background-color: #d2d0d0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+p {
+    text-align: center;
+    font-weight: bold;
+    font-family: sans-serif;
+}
+
+table {
+    margin: auto;
+    width: 100%;
+    height: 90%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+tr {
+    height: calc(100% / 6);
+}
+
+td {
+    padding: 2px;
+    height: 100%;
+}
+
+button {
+    width: 100%;
+    height: 100%;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+input {
+    width: 100%;
+    height: 30px;
+    font-size: 1.5rem;
+    text-align: right;
+    padding-right: 5px;
+}
